@@ -23,7 +23,7 @@ body {
     margin: 0;
     max-width: 100%;
     overflow-x: clip;
-    /* clip corta desbordes sin crear contenedor de scroll, preservando position: sticky */
+
 }
 
 .contenedor-principal {
@@ -314,21 +314,21 @@ footer {
     margin-top: 1.5rem;
 }
 
-/* Redactores de las entradas de Blog */
+
 .redactores-list {
     list-style: none;
     padding: 0;
     margin: 1.5rem 0;
     display: grid;
-    grid-auto-flow: column; /* Cada li forma una columna del grid */
-    grid-auto-columns: max-content; /* El ancho de cada columna se ajusta a su contenido */
-    align-items: center; /* Centra verticalmente el título respecto a los redactores */
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    align-items: center;
     justify-content: flex-start;
     gap: 1.5rem;
 }
 
 .redactores-titulo,
-.redactores-list > li:first-child {
+.redactores-list>li:first-child {
     font-weight: bold;
     font-size: 1.1rem;
     color: #f0f8ff;
@@ -336,8 +336,8 @@ footer {
 
 .redactores-img {
     display: flex;
-    flex-direction: column; /* Coloca el nombre debajo de la imagen */
-    align-items: center; /* Centra horizontalmente imagen y nombre */
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     gap: 0.4rem;
 }
@@ -486,11 +486,7 @@ footer {
     }
 }
 
-/* ==========================================================================
-   ESTILOS DEL CARRITO Y BOTÓN NAV (Proyecto Final - Clases 12 a 14)
-   ========================================================================== */
 
-/* Botón del Carrito en el Nav */
 .nav-carrito-btn {
     background-color: #ffffff;
     color: #187C96;
@@ -521,7 +517,6 @@ footer {
     font-weight: bold;
 }
 
-/* Modal / Panel del Carrito */
 .modal-carrito {
     position: fixed;
     top: 0;
@@ -546,7 +541,8 @@ footer {
     border-radius: 10px;
     width: 100%;
     max-width: 550px;
-    max-height: 90vh; /* Permite aprovechar mejor la pantalla en notebooks */
+    max-height: 90vh;
+    /* Permite aprovechar mejor la pantalla en notebooks */
     display: flex;
     flex-direction: column;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
@@ -580,19 +576,19 @@ footer {
     line-height: 1;
 }
 
-/* Vistas internas del modal (Carrito y Checkout) */
+
 #vista-carrito,
 #vista-checkout {
     display: flex;
     flex-direction: column;
     flex: 1;
-    min-height: 0; /* Permite que el contenedor flex hijo se adapte y no desborde la pantalla */
+    min-height: 0;
     overflow: hidden;
 }
 
 .modal-body {
     padding: 1.25rem;
-    overflow-y: auto; /* Habilita el scroll interno en caso de pantallas bajas */
+    overflow-y: auto;
     flex: 1;
     min-height: 0;
 }
@@ -601,7 +597,7 @@ footer {
     padding: 1rem 1.25rem;
     background-color: #f8fafc;
     border-top: 1px solid #eeeeee;
-    flex-shrink: 0; /* El footer nunca se encoge ni se oculta */
+    flex-shrink: 0;
 }
 
 .carrito-vacio {
@@ -726,21 +722,16 @@ footer {
     background-color: #26af5f;
 }
 
-/* ==========================================================================
-   AJUSTES SOLICITADOS: NAV Y CARDS DE ADICIONALES
-   ========================================================================== */
 
-/* 1. Contenedor del Nav con Carrito a la derecha y Menú siempre CENTRADO */
 .nav-contenedor {
     max-width: 1200px;
     margin: 0 auto;
     display: flex;
     justify-content: center;
-    /* Menú siempre centrado en el medio */
     align-items: center;
     position: relative;
     padding: 0 50px;
-    /* Padding bilateral simétrico para que el carrito flotante no lo descentre */
+
 }
 
 .nav-contenedor .nav-list {
@@ -764,7 +755,7 @@ footer {
     transform: translateY(-50%) scale(1.05);
 }
 
-/* Ajustes responsivos para Tablet y Mobile (Sticky impecable, centrado y carrito compacto) */
+
 @media (max-width: 920px) {
     nav {
         padding: 0.5rem 0.75rem;
@@ -779,7 +770,7 @@ footer {
         gap: 1.1rem;
     }
 
-    /* Ocultamos el texto 'Carrito' para que sea solo icono + badge */
+
     .nav-carrito-texto {
         display: none;
     }
@@ -804,30 +795,24 @@ footer {
         width: 100%;
         padding-left: 0.25rem;
         padding-right: 50px;
-        /* Espacio reservado para el botón flotante del carrito a la derecha */
         position: relative;
     }
 
     .nav-contenedor .nav-list {
         display: flex;
         flex-wrap: nowrap;
-        /* Una sola línea, nunca baja a una segunda */
         justify-content: flex-start;
-        /* Alineado a la izquierda */
         align-items: center;
         gap: 0.55rem;
         margin: 0;
         padding: 0.2rem 0;
         overflow-x: auto;
-        /* Permite scroll horizontal suave si la pantalla es ultra estrecha */
         scrollbar-width: none;
-        /* Firefox */
         width: 100%;
     }
 
     .nav-contenedor .nav-list::-webkit-scrollbar {
         display: none;
-        /* Chrome, Safari, Edge */
     }
 
     .nav-contenedor .nav-list li {
@@ -839,7 +824,6 @@ footer {
         padding: 0.2rem 0.25rem;
     }
 
-    /* Carrito compacto en la esquina derecha a la misma altura */
     .nav-carrito-texto {
         display: none;
     }
@@ -861,7 +845,6 @@ footer {
     }
 }
 
-/* 2. Cards de Adicionales compactas y cuadradas */
 .lista-servicios>li.item-adicional {
     width: calc(25% - 1.5rem);
     max-width: 100%;
@@ -919,9 +902,6 @@ footer {
     padding: 6px 12px;
 }
 
-/* ==========================================================================
-   ESTILOS DE LA VISTA DE CHECKOUT / FORMULARIO DENTRO DEL MODAL
-   ========================================================================== */
 .resumen-checkout {
     background-color: #f1f5f9;
     padding: 10px 15px;
@@ -980,12 +960,10 @@ footer {
     min-height: 14px;
 }
 
-/* Clase utilitaria global para ocultar vistas y elementos */
 .oculto {
     display: none !important;
 }
 
-/* Ajustes para pantallas con poca altura vertical (notebooks, laptops y tablets apaisadas) */
 @media (max-height: 720px) {
     .modal-contenido {
         max-height: 94vh;
